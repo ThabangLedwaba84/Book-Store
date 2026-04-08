@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Khalifa">
+    <title>Login</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<style>
+    body{
+    background-image: url("/images/Library.webp");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+h1{
+    text-align: center;
+}
+
+@import url("https://font.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap");
+
+
+.wrapper{
+    width: 420px;
+    background: transparent;
+    border: 2px soild rgba(255, 255, 255, .2);
+    border-radius: 10px;
+    backdrop-filter: blur;
+    box-shadow: 0 0 10px rgba(0,0,0.2);
+    padding: 30px 40px;
+}
+.wrapper h1{
+    color: white;
+    
+
+}
+
+*{
+margin: 0;
+padding: 0;
+box-sizing:border-box;
+font-family: "Poppins",san-serif;
+}
+
+body{
+    display:flex;
+    justify-content: Center;
+    align-items: Center;
+    min-height:100vh;
+
+}
+
+.input-box i {
+    color: white;
+    right: 20px;
+    left:50%;
+    
+}
+
+.Forgot-password{
+    color:white;
+    font-size: 14.5px;
+    
+}
+
+.Forgot-password a{
+color:black;
+font-weight: 400;
+text-align: right;
+margin-top: 10px;
+
+}
+
+.Forgot-password a:hover{
+    text-decoration:underline;
+}
+
+.wrapper .btn{
+    width: 40%;
+    height: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 1);
+    cursor: pointer;
+    margin-top: 20px;
+    margin-left: 100px;
+    font-size: 16px;
+    color:black;
+}
+
+.wrapper .Create-Account{
+    color: white;
+    font-size: 14.5px;
+    margin-top: 10px; 
+}
+
+.Create-Account a{
+    color:black;
+font-weight: 500;
+}
+
+input{
+    margin-left: 80px;
+  }
+</style>
+<body>
+
+  <div class="wrapper">
+  <form action="">
+<h1> <i>Login</i></h1>
+<br>
+<div class ="input-box">
+    <input type="text" placeholder="Email" required>
+    <i class='bx bxs-user'></i>
+</div>
+<br>
+<div class ="input-box">
+    <input type="password" placeholder="Password" required>
+    <i class='bx bxs-lock-alt'></i>
+</div>
+<br>
+<div class="Forgot-password">
+<label><input type="checkbox">Remember me</label>
+<a href="#">Forgot password?</a>
+</div>
+
+<br>
+<Button type="submit" class="btn" > Login</Button> 
+<div class="Create-Account">
+    <p> If you dont have an account click on <a href="SignUp.html">Create Account</a> </p>
+</div>
+  </form>
+    </div>
+    
+</body>
+</html>
